@@ -81,8 +81,15 @@ jobs:
 
             ## diagnosis
             Lee CLAUDE.md y el código relacionado antes de concluir. Distingue lo que has confirmado
-            en el código de lo que es una hipótesis. Escribe en español, en Markdown y de forma
-            breve, con estas secciones de nivel 3:
+            en el código de lo que es una hipótesis. Escribe en español y de forma breve.
+
+            El texto se publica tal cual como comentario del issue, así que debe ser Markdown que
+            GitHub renderice bien (GitHub Flavored Markdown): saltos de línea reales, una línea en
+            blanco antes y después de cada encabezado, lista y bloque de código, código en línea
+            entre comillas invertidas y bloques de código con su lenguaje (por ejemplo, ```js). No
+            uses HTML ni envuelvas el diagnóstico entero en un bloque de código.
+
+            Usa estas secciones de nivel 3:
 
             ### Resumen
             Qué se pide o qué falla, en una o dos frases.
